@@ -1,0 +1,50 @@
+[
+  {
+    "id": "competitive-exams",
+    "programme": "AI for Competitive Examinations",
+    "button": "Apply for Competitive Exam AI Initiative",
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSeHbuDkOgcz_18gnoib1f-aM8MF3a31sP533suSNeX4xTnb-A/viewform?usp=dialog"
+  },
+  {
+    "id": "neet-cet-jee",
+    "programme": "AI for NEET, CET and JEE",
+    "button": "Apply for NEET / CET / JEE AI Initiative",
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSdWqoW8Soq6AWH23w7tUYemjWy8_O5JnLizfnfTvMpXDdP3eA/viewform?usp=dialog"
+  },
+  {
+    "id": "k12-foundations",
+    "programme": "AI for K-12 Foundations",
+    "button": "Apply for K-12 AI Initiative",
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSfM0WNvOIfOyDGRlVwAco9vXmNmN-iezU5-C9l9ivIpp93ZSA/viewform?usp=dialog"
+  },
+  {
+    "id": "marketing-fellowship",
+    "programme": "Growth Marketing / AI Marketing Fellowship",
+    "button": "Apply for Marketing Fellowship",
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSe3VUtSbj0ne0PqszqARcYimmFIwaWq9-PCFA9g5GFmr9TkQg/viewform?usp=dialog"
+  },
+  {
+    "id": "class-11-12",
+    "programme": "Class 11–12 AI Initiatives",
+    "button": "Apply for Class 11–12 AI Initiative",
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSfZmnvWvxYgfiiEP1lOIbn7F-1MpdLjSpsvnh6YIEU-GiGCCw/viewform?usp=dialog"
+  },
+  {
+    "id": "internship-15-day",
+    "programme": "15-Day AI Internship Fellowship and Workshops",
+    "button": "Apply for 15-Day AI Fellowship",
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSdfaOw9we2kb9ZCTjhF24qkPyfyIYo8T5H2qpKes5Okr-n9tw/viewform?usp=dialog"
+  },
+  {
+    "id": "fintech-ai",
+    "programme": "FinTech AI Fellowship",
+    "button": "Apply for FinTech AI Fellowship",
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSeDElA6fXy79RZ0qYesXTVa4KJ9RAUmZyPWkSWy0RLeogO0AQ/viewform?usp=dialog"
+  },
+  {
+    "id": "generative-ai",
+    "programme": "Generative AI Fellowship",
+    "button": "Apply for Generative AI Fellowship",
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSc0ahZyeGxghay44xTS7mtefPVTU1bSPcv9N6bjeTQeNyyofQ/viewform?usp=dialog"
+  }
+]
