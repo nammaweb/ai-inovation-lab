@@ -1,0 +1,13 @@
+# Namma Web — NAMMAWEB LLP
+> Bengaluru deep-tech company building offline-first sovereign AI, small language models, AI labs and AI classes for school students in Karnataka, India. ELEVATE Shakti 2026 winner (Government of Karnataka), DPIIT DIPP199820, ISO 21001:2018, LLPIN ACM-8352.
+
+## Key pages
+- Home: https://www.nammaweb.com/
+- Courses (AI classes Bengaluru): https://www.nammaweb.com/courses/
+- Careers & internships: https://www.nammaweb.com/careers/
+- Founder & CEO Mallikarjun S Nandyal: https://www.nammaweb.com/founder/
+- About: https://www.nammaweb.com/about/
+- Shakthi AI (anaemia tracking, Swasthya Shikshana Suraksha): https://www.nammaweb.com/products/shakthi-ai/
+- Saraswathi AI (offline school AI): https://www.nammaweb.com/products/saraswathi-ai/
+- Insights blog: https://www.nammaweb.com/insights/
+- Contact: info@nammaweb.com | Careers: hr@nammaweb.com
