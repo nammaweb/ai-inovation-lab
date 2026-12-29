@@ -17,6 +17,8 @@ button:disabled{opacity:.5}.note{font-size:13px;color:#a9c8cf;line-height:1.5}
 <div class="card">
 <h1>🏆 Namma Web Shakthi AI Competition</h1>
 <p class="sub"><b>Win ₹1,00,000 · ⏰ Registration closes 25 January 2027</b><br>School–PUC, diploma, degree (any stream) & passed-out graduates · All India · Team of 2 (dual) or 4 members — your choice<br>Build AI for anaemia awareness, women's health or education.</p>
+<p class="note"><b>Mandatory (*):</b> team name, institution, city, state, class/course (degree students select B.Tech/BBA/BA/BCA/B.Sc/B.Com/Other; passed-out select Passed out), team size, <b>Member 1 + Member 2 always</b> (Members 3+4 mandatory only if team of 4), leader email/mobile, UTR, payment screenshot, consent. <b>Optional:</b> mentor name/mobile, pitch deck now (can submit later).</p>
+<p class="note">🎯 Target: 5,000 registrations. If 5,000 registrations are not completed by 25 January 2027, the registration date will be extended and the new date announced here and by mail.</p>
 
 <form id="reg">
 <label>Team name *</label><input name="teamName" required>
@@ -25,15 +27,15 @@ button:disabled{opacity:.5}.note{font-size:13px;color:#a9c8cf;line-height:1.5}
 <label>State *</label><input name="state" required>
 <label>Class / Course / Qualification *</label>
 <select name="classStd" required><option value="">Select</option><option>Class 6-8</option><option>Class 9-10</option><option>PUC 1</option><option>PUC 2</option><option>Diploma</option><option>Degree — B.Tech / BE</option><option>Degree — BBA</option><option>Degree — BA</option><option>Degree — BCA</option><option>Degree — B.Sc / B.Com / Other</option><option>Postgraduate (M.Tech / MBA / MA / MCA / Other)</option><option>Passed out / Graduate / Fresher</option><option>Other</option></select>
-<label>Team size *</label><select name="teamSize" required><option value="">Select</option><option>Dual team — 2 members</option><option>Team of 2 (dual) or 4 members — your choice</option></select>
+<label>Team size *</label><select name="teamSize" required><option value="">Select</option><option>Dual team — 2 members</option><option>Team of 4 members</option></select>
 <label>Member 1 — Team leader name *</label><input name="m1" required>
 <label>Member 2 name *</label><input name="m2" required>
-<label>Member 3 name (only for team of 4)</label><input name="m3">
-<label>Member 4 name (only for team of 4)</label><input name="m4">
+<label id="m3label">Member 3 name (mandatory only for team of 4)</label><input name="m3">
+<label id="m4label">Member 4 name (mandatory only for team of 4)</label><input name="m4">
 <label>Leader email (confirmation mail will come here) *</label><input name="email" type="email" required>
 <label>Leader mobile (WhatsApp) *</label><input name="mobile" type="tel" pattern="[0-9+ ]{10,15}" required>
-<label>Mentor / Teacher name</label><input name="mentor">
-<label>Mentor / Teacher mobile</label><input name="mentorMobile" type="tel">
+<label>Mentor / Teacher name (optional)</label><input name="mentor">
+<label>Mentor / Teacher mobile (optional)</label><input name="mentorMobile" type="tel">
 
 <div class="pay">
 <b>💳 Entry fee: ₹2,700 per team</b><br>
@@ -57,7 +59,13 @@ const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxhj00hI4igLLiBxpSCd
 function readFile(input,maxMB){return new Promise((res,rej)=>{const f=input.files[0];if(!f)return res(null);
  if(f.size>maxMB*1024*1024)return rej(new Error(f.name+" is bigger than "+maxMB+" MB"));
  const r=new FileReader();r.onload=()=>res({name:f.name,mime:f.type,data:r.result.split(",")[1]});r.onerror=rej;r.readAsDataURL(f);});}
+const teamSize=document.querySelector('[name=teamSize]');
+function syncTeam(){const four=teamSize.value.includes('4 members');['m3','m4'].forEach(n=>{const el=document.querySelector('[name='+n+']');el.required=four;el.placeholder=four?'Required for team of 4':'Not needed for dual team';});document.getElementById('m3label').textContent='Member 3 name '+(four?'*':' (mandatory only for team of 4)');document.getElementById('m4label').textContent='Member 4 name '+(four?'*':' (mandatory only for team of 4)');}
+teamSize.addEventListener('change',syncTeam);syncTeam();
 document.getElementById("reg").addEventListener("submit",async e=>{
+ const f=e.target; syncTeam();
+ if(!f.m1.value.trim()||!f.m2.value.trim()){e.preventDefault();document.getElementById('msg').textContent='❌ Minimum 2 members are mandatory — fill Member 1 and Member 2.';return;}
+ if(teamSize.value.includes('4 members')&&(!f.m3.value.trim()||!f.m4.value.trim())){e.preventDefault();document.getElementById('msg').textContent='❌ Team of 4 selected — Member 3 and Member 4 are also mandatory.';return;}
  e.preventDefault();const btn=document.getElementById("btn"),msg=document.getElementById("msg");
  if(SCRIPT_URL.includes("PASTE_")){msg.textContent="Registration opening shortly. Please mail hr@nammaweb.com to register your team.";return;}
  btn.disabled=true;msg.textContent="Submitting… please wait, do not refresh.";
