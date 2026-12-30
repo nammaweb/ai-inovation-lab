@@ -12,45 +12,61 @@ input,select{width:100%;box-sizing:border-box;padding:12px;border-radius:10px;bo
 .pay{background:#123a2a;border:1px solid #2e7d5b;border-radius:14px;padding:16px;margin:20px 0;line-height:1.6}
 button{width:100%;padding:16px;border:0;border-radius:12px;background:#14b8a6;color:#04201c;font-size:18px;font-weight:800;cursor:pointer;margin-top:20px}
 button:disabled{opacity:.5}.note{font-size:13px;color:#a9c8cf;line-height:1.5}
+.trust{border:1px solid #2a6478;border-radius:12px;padding:12px 14px;line-height:1.7;margin:14px 0;background:#0a1d2c}
+.trust a{color:#7ef0e2}.steps{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}.steps span{border:1px solid #2a6478;border-radius:999px;padding:7px 12px;font-size:13px;font-weight:700}
+.wa{display:block;text-align:center;background:#25d366;color:#06351a!important;text-decoration:none;font-weight:800;padding:14px;border-radius:12px;margin:14px 0}
+.copybtn{width:auto;padding:9px 16px;font-size:15px;margin:8px 0 0;background:#f5b301;color:#231a00}
+h2.sec{font-size:19px;margin:26px 0 4px;color:#7ef0e2}
+.stickybar{position:fixed;left:10px;right:10px;bottom:10px;z-index:50;display:none;gap:8px}.stickybar a{flex:1;text-align:center;padding:13px 8px;border-radius:12px;font-weight:800;text-decoration:none}.stickybar .w{background:#25d366;color:#06351a}@media(max-width:760px){.stickybar{display:flex}body{padding-bottom:84px}}
 #msg{margin-top:16px;font-weight:700;line-height:1.6}
 </style></head><body>
 <div class="card">
 <h1>🏆 Namma Web Shakthi AI Competition</h1>
-<p class="sub"><b>Win ₹1,00,000 · ⏰ Registration closes 25 January 2027</b><br>School–PUC, diploma, degree (any stream) & passed-out graduates · All India · Team of 2 (dual) or 4 members — your choice<br>Build AI for anaemia awareness, women's health or education.</p>
+<p class="sub"><b>Win ₹1,00,000 · ⏰ Registration closes 25 January 2027</b><br>School–PUC, diploma, degree (any stream) & passed-out graduates · All India · Team of 2 (dual) or 4 members — your choice<br>Build AI for anaemia awareness, women's health or education. <b>Selected/winners: direct placement at NWR Labs, no separate interview for them</b> (winning freshers up to ₹4 LPA; terms with selected/winning team).</p>
+<div class="trust">✅ <b>Organised by NAMMAWEB LLP, Bengaluru</b> (LLPIN ACM-8352) · <b>ELEVATE Shakti 2026 Winner, Government of Karnataka</b> · DPIIT DIPP199820 · ISO 21001:2018 · <a href="../../recognition/">Recognition</a> · <a href="../../about/">About</a><br>Doubt before paying? <a href="https://wa.me/919241527429?text=Hi%20Namma%20Web%2C%20I%20need%20help%20registering%20my%20team%20for%20the%20Shakthi%20AI%20Competition." target="_blank" rel="noopener">WhatsApp 92415 27429</a> or mail hr@nammaweb.com — ask first, pay only when clear.</div>
+<div class="steps"><span>1 · Team details</span><span>2 · Members</span><span>3 · Payment + submit</span><span>⏱ About 2 minutes</span></div>
+<p class="note">💾 Your typed details auto-save on this phone/browser only, so a refresh will not erase the form. Pitch deck and mentor are optional now.</p>
 <p class="note"><b>Mandatory (*):</b> team name, institution, city, state, class/course (degree students select B.Tech/BBA/BA/BCA/B.Sc/B.Com/Other; passed-out select Passed out), team size, <b>Member 1 + Member 2 always</b> (Members 3+4 mandatory only if team of 4), leader email/mobile, UTR, payment screenshot, consent. <b>Optional:</b> mentor name/mobile, pitch deck now (can submit later).</p>
 <p class="note">⏰ Registration closes 25 January 2027. Register early to confirm your team.</p>
 
-<form id="reg">
-<label>Team name *</label><input name="teamName" required>
+<form id="reg" autocomplete="on">
+<h2 class="sec">1 · Team details</h2>
+<label>Team name *</label><input name="teamName" required placeholder="e.g. Shakthi Stars" autocomplete="organization">
 <label>School / College / Institution name * (passed-out: your last institution)</label><input name="school" required>
-<label>City *</label><input name="city" required>
-<label>State *</label><input name="state" required>
+<label>City *</label><input name="city" required placeholder="e.g. Bengaluru" autocomplete="address-level2">
+<label>State *</label><input name="state" required placeholder="e.g. Karnataka" autocomplete="address-level1">
 <label>Class / Course / Qualification *</label>
 <select name="classStd" required><option value="">Select</option><option>Class 6-8</option><option>Class 9-10</option><option>PUC 1</option><option>PUC 2</option><option>Diploma</option><option>Degree — B.Tech / BE</option><option>Degree — BBA</option><option>Degree — BA</option><option>Degree — BCA</option><option>Degree — B.Sc / B.Com / Other</option><option>Postgraduate (M.Tech / MBA / MA / MCA / Other)</option><option>Passed out / Graduate / Fresher</option><option>Other</option></select>
 <label>Team size *</label><select name="teamSize" required><option value="">Select</option><option>Dual team — 2 members</option><option>Team of 4 members</option></select>
+<h2 class="sec">2 · Members (minimum 2)</h2>
 <label>Member 1 — Team leader name *</label><input name="m1" required>
 <label>Member 2 name *</label><input name="m2" required>
 <label id="m3label">Member 3 name (mandatory only for team of 4)</label><input name="m3">
 <label id="m4label">Member 4 name (mandatory only for team of 4)</label><input name="m4">
-<label>Leader email (confirmation mail will come here) *</label><input name="email" type="email" required>
-<label>Leader mobile (WhatsApp) *</label><input name="mobile" type="tel" pattern="[0-9+ ]{10,15}" required>
+<label>Leader email (confirmation mail will come here) *</label><input name="email" type="email" required placeholder="you@example.com" autocomplete="email" inputmode="email">
+<label>Leader mobile (WhatsApp) *</label><input name="mobile" type="tel" pattern="[0-9+ ]{10,15}" required placeholder="10-digit WhatsApp number" autocomplete="tel" inputmode="tel">
 <label>Mentor / Teacher name (optional)</label><input name="mentor">
 <label>Mentor / Teacher mobile (optional)</label><input name="mentorMobile" type="tel">
 
+<h2 class="sec">3 · Payment + submit</h2>
 <div class="pay">
-<b>💳 Entry fee: ₹250 per team</b><br>
-Pay by GPay / PhonePe / UPI to: <b style="font-size:20px">9241527429</b><br>
-<span class="note">Write your team name in the payment note. Then upload the screenshot below. Registration is confirmed after payment verification by Namma Web HR.</span>
+<b>💳 Entry fee: ₹250 per team</b> (one payment for the full team of 2 or 4)<br>
+Pay by GPay / PhonePe / UPI to this number: <b style="font-size:22px" id="upiNum">9241527429</b><br>
+<button type="button" class="copybtn" id="copyUpi">📋 Copy UPI number</button> <span class="note" id="copyMsg"></span><br>
+<span class="note">1) Paste the number in GPay/PhonePe/UPI and <b>check the payee name shown in your app</b> before confirming. 2) Write your <b>team name in the payment note</b>. 3) Come back here, enter the UTR and upload the screenshot. Do not pay anyone else claiming to collect for Namma Web.</span><br>
+<span class="note"><b>After you submit:</b> auto confirmation mail with your Team ID comes to the leader email; HR then verifies payment manually. No mail in 10 minutes? Check spam, then WhatsApp your team name + UTR — <b>do not pay again</b>.</span>
 </div>
 
-<label>UPI Transaction ID / UTR number *</label><input name="utr" required>
+<label>UPI Transaction ID / UTR number *</label><input name="utr" required placeholder="From your GPay/PhonePe receipt" inputmode="numeric">
 <label>Payment screenshot (image or PDF, max 5 MB) *</label><input name="payFile" type="file" accept="image/*,.pdf" required>
 <label>Pitch deck (PDF/PPT, max 10 MB) — optional now, can submit later</label><input name="deckFile" type="file" accept=".pdf,.ppt,.pptx">
 <label style="font-weight:400"><input type="checkbox" name="consent" required style="width:auto"> I confirm parent/teacher consent for members below 18, and the payment details are correct. *</label>
 
-<button id="btn" type="submit">Register Team →</button>
+<button id="btn" type="submit">✅ Register Team — Get Team ID →</button>
+<a class="wa" href="https://wa.me/919241527429?text=Hi%20Namma%20Web%2C%20I%20need%20help%20registering%20my%20team%20for%20the%20Shakthi%20AI%20Competition." target="_blank" rel="noopener">💬 Stuck? WhatsApp Help — 92415 27429</a>
+<a class="wa" style="background:#123a2a;color:#bff5d8!important;border:1px solid #2e7d5b" href="https://wa.me/919241527429?text=Hi%20Namma%20Web%2C%20I%20want%20to%20join%20the%20Shakthi%20AI%20Competition%20but%20I%20don%27t%20have%20a%20team%20yet.%20Please%20guide%20me." target="_blank" rel="noopener">No team yet? WhatsApp us — we will guide you</a>
 <div id="msg"></div>
-<p class="note">After submitting, an auto confirmation mail will be sent to the leader email. Queries: hr@nammaweb.com · nammaweb.com/shakthi-ai-competition</p>
+<p class="note">After submitting, an auto confirmation mail will be sent to the leader email. Queries: hr@nammaweb.com · WhatsApp 92415 27429 · nammaweb.com/shakthi-ai-competition</p>
 </form>
 </div>
 <script>
@@ -60,8 +76,15 @@ function readFile(input,maxMB){return new Promise((res,rej)=>{const f=input.file
  if(f.size>maxMB*1024*1024)return rej(new Error(f.name+" is bigger than "+maxMB+" MB"));
  const r=new FileReader();r.onload=()=>res({name:f.name,mime:f.type,data:r.result.split(",")[1]});r.onerror=rej;r.readAsDataURL(f);});}
 const teamSize=document.querySelector('[name=teamSize]');
-function syncTeam(){const four=teamSize.value.includes('4 members');['m3','m4'].forEach(n=>{const el=document.querySelector('[name='+n+']');el.required=four;el.placeholder=four?'Required for team of 4':'Not needed for dual team';});document.getElementById('m3label').textContent='Member 3 name '+(four?'*':' (mandatory only for team of 4)');document.getElementById('m4label').textContent='Member 4 name '+(four?'*':' (mandatory only for team of 4)');}
+function syncTeam(){const four=teamSize.value.includes('4 members');['m3','m4'].forEach(n=>{const el=document.querySelector('[name='+n+']');el.required=four;el.placeholder=four?'Required for team of 4':'Not needed for dual team';el.style.display=four?'':'none';document.getElementById(n+'label').style.display=four?'':'none';});document.getElementById('m3label').textContent='Member 3 name *';document.getElementById('m4label').textContent='Member 4 name *';}
 teamSize.addEventListener('change',syncTeam);syncTeam();
+
+// Copy UPI number
+document.getElementById('copyUpi').addEventListener('click',async()=>{try{await navigator.clipboard.writeText('9241527429');document.getElementById('copyMsg').textContent='✅ Copied — paste it in GPay/PhonePe.';}catch(e){document.getElementById('copyMsg').textContent='Copy this number: 9241527429';}});
+// Draft autosave on this device only (no file inputs)
+const DRAFT='nwShakthiDraft';const formEl=document.getElementById('reg');
+try{const saved=JSON.parse(localStorage.getItem(DRAFT)||'{}');Object.keys(saved).forEach(k=>{const el=formEl.elements[k];if(el&&el.type!=='file'&&el.type!=='checkbox')el.value=saved[k];});syncTeam();}catch(e){}
+formEl.addEventListener('input',()=>{try{const d={};Array.from(formEl.elements).forEach(el=>{if(el.name&&el.type!=='file'&&el.type!=='checkbox')d[el.name]=el.value;});localStorage.setItem(DRAFT,JSON.stringify(d));}catch(e){}});
 document.getElementById("reg").addEventListener("submit",async e=>{
  const f=e.target; syncTeam();
  if(!f.m1.value.trim()||!f.m2.value.trim()){e.preventDefault();document.getElementById('msg').textContent='❌ Minimum 2 members are mandatory — fill Member 1 and Member 2.';return;}
@@ -73,11 +96,11 @@ document.getElementById("reg").addEventListener("submit",async e=>{
   const fd=new FormData(e.target);const data=Object.fromEntries(fd.entries());
   data.payFile=await readFile(e.target.payFile,5);
   data.deckFile=await readFile(e.target.deckFile,10);
-  const r=await fetch(SCRIPT_URL,{method:"POST",body:JSON.stringify(data)});
+  const ctrl=new AbortController();const timer=setTimeout(()=>ctrl.abort(),60000);let r;try{r=await fetch(SCRIPT_URL,{method:"POST",body:JSON.stringify(data),signal:ctrl.signal});}finally{clearTimeout(timer);}
   const out=await r.json();
-  if(out.ok){msg.innerHTML="✅ Registration received! Your Team ID: <b>"+out.teamId+"</b><br>Confirmation mail sent to "+data.email+". Payment verification will be done by Namma Web HR.";e.target.reset();}
-  else{msg.textContent="❌ "+(out.error||"Something went wrong. Please try again or mail hr@nammaweb.com");}
- }catch(err){msg.textContent="❌ "+err.message;}
+  if(out.ok){msg.innerHTML="✅ Registration received! Your Team ID: <b>"+out.teamId+"</b> — screenshot this.<br>Confirmation mail sent to "+data.email+" (check spam too). HR will verify your payment manually. Questions? WhatsApp 92415 27429 with your Team ID.";try{localStorage.removeItem(DRAFT);}catch(_){}e.target.reset();syncTeam();}
+  else{msg.innerHTML="❌ "+(out.error||"Something went wrong.")+"<br>Do not pay again. WhatsApp <a style=\"color:#7ef0e2\" href=\"https://wa.me/919241527429?text=Hi%20Namma%20Web%2C%20I%20paid%20for%20Shakthi%20AI%20Competition%20registration%20and%20need%20help.%20My%20team%20name%20and%20UTR%20are%3A%20\" target=\"_blank\" rel=\"noopener\">92415 27429</a> with your team name + UTR, or mail hr@nammaweb.com.";}
+ }catch(err){msg.innerHTML="❌ "+(err.name==="AbortError"?"Taking too long — your registration may still have reached us.":err.message)+"<br><b>Do not pay again.</b> WhatsApp <a style=\"color:#7ef0e2\" href=\"https://wa.me/919241527429?text=Hi%20Namma%20Web%2C%20I%20paid%20for%20Shakthi%20AI%20Competition%20registration%20and%20need%20help.%20My%20team%20name%20and%20UTR%20are%3A%20\" target=\"_blank\" rel=\"noopener\">92415 27429</a> with your team name + UTR + screenshot, or mail hr@nammaweb.com.";}
  btn.disabled=false;
 });
-</script></body></html>
+</script><div class="stickybar"><a class="w" href="https://wa.me/919241527429?text=Hi%20Namma%20Web%2C%20I%20need%20help%20registering%20my%20team%20for%20the%20Shakthi%20AI%20Competition." target="_blank" rel="noopener">💬 WhatsApp Help — 92415 27429</a></div></body></html>
